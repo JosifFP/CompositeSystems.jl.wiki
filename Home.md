@@ -5,7 +5,7 @@ This package provides a multi-threaded implementation of Sequential Monte Carlo 
 ## Getting the package
 
 ```julia
-Pkg.add("SequentialMonteCarlo")
+Pkg.add("CompositeSystems")
 ```
 
 ## Quick start
