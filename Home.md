@@ -8,7 +8,7 @@ This package provides a multi-threaded implementation of Sequential Monte Carlo 
 Pkg.add("SequentialMonteCarlo")
 ```
 
-## Quick start:
+## Quick start
 
 Installation:
 * Get a free academic gurobi licence at [https://www.gurobi.com/academia/academic-program-and-licenses/](https://www.gurobi.com/academia/academic-program-and-licenses/)
