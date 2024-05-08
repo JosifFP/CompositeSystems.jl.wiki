@@ -2,12 +2,6 @@
 
 This package provides a multi-threaded implementation of Sequential Monte Carlo simulation for Composite Generation and Bulk Transmission Power Systems (CSR Assessment).
 
-## Getting the package
-
-```julia
-Pkg.add("CompositeSystems")
-```
-
 ## Quick start
 
 Installation:
