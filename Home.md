@@ -9,6 +9,13 @@ Installation:
 * Clone the repo
   ```sh
   git clone https://github.com/JosifFP/CompositeSystems.jl.git
+
+* In VS Code, open the package's folder and run julia in the terminal. Then, run the following commands in julia REPL:
+```julia
+using Pkg
+Pkg.activate(".")
+Pkg.instantiate(; verbose = false)
+
   ```
 * Install dependent packages and Gurobi license
   1. Install Gurobi license: https://www.gurobi.com/features/academic-named-user-license
