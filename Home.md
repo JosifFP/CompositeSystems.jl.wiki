@@ -21,8 +21,20 @@ Pkg.instantiate(; verbose = false)
   1. Install Gurobi license: https://www.gurobi.com/features/academic-named-user-license
   2. Request license https://portal.gurobi.com/iam/licenses/request
   3. Follow instructions here: https://github.com/jump-dev/Gurobi.jl
-* In VSCode or a different code editor, load the package:
+  4. In Julia (VS Code), set the GUROBI_HOME environment variable to point to your local installation:
+```julia
+# On Windows, this might be
+ENV["GUROBI_HOME"] = "C:\\Program Files\\gurobi1100\\win64"
+# ... or perhaps ...
+ENV["GUROBI_HOME"] = "C:\\gurobi1100\\win64"
+# On Mac, this might be
+ENV["GUROBI_HOME"] = "/Library/gurobi1100/macos_universal2"
+# Test the license
+a = Ref{Ptr{Cvoid}}()
+ret = Gurobi.GRBloadenv(a, C_NULL)
+Gurobi._check_ret(a[], ret)
 
+* In VSCode or a different code editor, load CompositeSystems:
 ```julia
 using CompositeSystems
 
