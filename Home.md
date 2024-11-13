@@ -15,8 +15,8 @@ Installation:
 using Pkg
 Pkg.activate(".")
 Pkg.instantiate(; verbose = false)
-
   ```
+
 * Install dependent packages and Gurobi license
   1. Install Gurobi license: https://www.gurobi.com/features/academic-named-user-license
   2. Request license https://portal.gurobi.com/iam/licenses/request
@@ -33,13 +33,12 @@ ENV["GUROBI_HOME"] = "/Library/gurobi1100/macos_universal2"
 a = Ref{Ptr{Cvoid}}()
 ret = Gurobi.GRBloadenv(a, C_NULL)
 Gurobi._check_ret(a[], ret)
+```
 
 * In VSCode or a different code editor, load CompositeSystems:
 ```julia
 using CompositeSystems
-
 ## Run one of the test systems:
-
 import PowerModels, Ipopt, JuMP, Dates
 import JuMP: JuMP, optimizer_with_attributes, termination_status
 import Gurobi, Juniper, Ipopt
